@@ -11,7 +11,10 @@ A mathematical modeling project exploring aquatic **eutrophication** through cou
 
 ## 1. 2D Model: Nitrogen and Algae
 
-$$\begin{cases} \dfrac{dN}{dt} = I - \alpha \left( r \cdot \dfrac{N}{K + N} \cdot A \right) - d \cdot N \\ \dfrac{dA}{dt} = \left( r \cdot \dfrac{N}{K + N} \cdot A \right) - m \cdot A \end{cases}$$
+$$\begin{cases} 
+\dfrac{dN}{dt} = I - \alpha \left( r \cdot \dfrac{N}{K + N} \cdot A \right) - d \cdot N \\ 
+\dfrac{dA}{dt} = \left( r \cdot \dfrac{N}{K + N} \cdot A \right) - m \cdot A 
+\end{cases}$$
 
 * **State variables:** Nitrogen content $N(t)$ and algae biomass $A(t)$.
 * **Key findings:**
@@ -23,7 +26,12 @@ $$\begin{cases} \dfrac{dN}{dt} = I - \alpha \left( r \cdot \dfrac{N}{K + N} \cdo
 
 ## 2. 4D Model: Eutrophication & Hypoxia
 
-$$\begin{cases} \dfrac{dN}{dt} = I - \alpha \cdot \phi_A(N) A - d \cdot N \\ \dfrac{dA}{dt} = \phi_A(N) A - m_A A - \dfrac{1}{Y_F} \phi_F(A) F \\ \dfrac{dO}{dt} = k_{\text{rea}}(O_{\text{sat}} - O) + \beta_p \phi_A(N) A - \beta_d m_A A - \beta_r F \\ \dfrac{dF}{dt} = \phi_F(A) F - \left(m_F + \mu_{\text{hyp}}(O)\right) F \end{cases}$$
+$$\begin{cases} 
+\dfrac{dN}{dt} = I - \alpha \cdot \phi_A(N) A - d \cdot N \\ 
+\dfrac{dA}{dt} = \phi_A(N) A - m_A A - \dfrac{1}{Y_F} \phi_F(A) F \\ 
+\dfrac{dO}{dt} = k_{\text{rea}}(O_{\text{sat}} - O) + \beta_p \phi_A(N) A - \beta_d m_A A - \beta_r F \\ 
+\dfrac{dF}{dt} = \phi_F(A) F - \left(m_F + \mu_{\text{hyp}}(O)\right) F 
+\end{cases}$$
 
 with:
 * **Algae growth (Monod):** $\phi_A(N) = r_A \dfrac{N}{K_A + N}$
