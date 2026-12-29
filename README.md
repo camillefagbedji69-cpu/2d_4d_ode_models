@@ -18,9 +18,9 @@ $$\begin{cases}
 
 * **State variables:** Nitrogen content $N(t)$ and algae biomass $A(t)$.
 * **Key findings:**
-  * Algae-free equilibrium: $E_0 = (I/d, \; 0)$.
-  * Coexistence equilibrium: $E_1 = \left(\dfrac{mK}{r - m}, \; \dfrac{1}{\alpha m}\left(I - \dfrac{dmK}{r - m}\right)\right)$.
-  * **Transcritical bifurcation:** When nutrient input $I$ exceeds the critical threshold $I_c = \dfrac{dmK}{r-m}$, $E_0$ loses stability (saddle point) and $E_1$ emerges as locally asymptotically stable ($\text{Tr}(J) < 0$, $\det(J) > 0$). Notably, at $E_1$, excess nitrogen input increases $A^*$ rather than $N^*$.
+  * Algae-free equilibrium: $E_0 = (I/d \; 0)$.
+  * Coexistence equilibrium: $E_1 = \left(\dfrac{mK}{r - m} \; \dfrac{1}{\alpha m}\left(I - \dfrac{dmK}{r - m}\right)\right)$.
+  * **Transcritical bifurcation:** When nutrient input $I$ exceeds the critical threshold $I_c = \dfrac{dmK}{r-m}$, $E_0$ loses stability (saddle point) and $E_1$ emerges as locally asymptotically stable ($\text{Tr}(J) < 0$, $\det(J) > 0$). Notably, at $E_1$, excess nitrogen input increases A* rather than N*.
 
 ---
 
